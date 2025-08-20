@@ -1,8 +1,8 @@
 # Multi-Electrode Resistivity Tomography and Landslide Alert System
 
-**Author**: Mohit Choudhary  
+**Author**: Anurag Varshney  
 **Department**: Electrical Engineering, National Institute of Technology, Hamirpur  
-**Email**: 22BEE073@nith.ac.in  
+**Email**: 22BEE031@nith.ac.in  
 
 ---
 
@@ -66,3 +66,4 @@ This project is licensed under the MIT License. See the LICENSE file for details
 ## Acknowledgments
 - Team contributions and guidance from faculty at NIT Hamirpur.
 - References to scientific papers on ERT techniques and landslide monitoring.
+
